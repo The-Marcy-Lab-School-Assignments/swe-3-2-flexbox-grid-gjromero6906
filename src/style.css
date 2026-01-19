@@ -5,6 +5,7 @@
 }
 
 img {
+  display: flex;
   width: 100%;
 }
 
@@ -19,11 +20,16 @@ body {
 }
 
 header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
   padding-bottom: 20px;
   border-bottom: 1px solid #d1d1d1;
 }
 
 nav > a {
+  display: inline;
+  gap: 2rem;
   font-size: 1.3rem;
   text-decoration: none;
   color: #333;
@@ -46,3 +52,13 @@ footer {
 /* ================================ */
 /* Add your CSS below this line */
 /* ================================ */
+main>h1{
+  display: flex;
+  flex-wrap: wrap;
+  row-gap:40px;
+  background-color: aqua;
+}
+aside{
+  display: flex;
+  flex-direction: column;
+}
